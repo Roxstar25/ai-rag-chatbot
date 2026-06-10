@@ -98,7 +98,7 @@ Create a **serverless** index with:
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:8082/chat
 
 ## Deploy (Vercel)
 
